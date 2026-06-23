@@ -1,0 +1,9 @@
+# Ye file Android Studio khud "local.properties" naam se root folder mein banata hai.
+# Apna Hugging Face token us file ke END mein is line ke saath add karein:
+#
+# HF_API_TOKEN=hf_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+#
+# Phir app/build.gradle.kts mein wapas jaake check karein ki
+# buildConfigField line project.findProperty("HF_API_TOKEN") use kar rahi hai - already set hai.
+#
+# IMPORTANT: local.properties file ko kabhi GitHub par push na karein (.gitignore mein already hota hai)
